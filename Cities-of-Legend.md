@@ -1,0 +1,1 @@
+Welcome to the Cities of Legend wiki! This wiki will explain how the major game play systems interact, and what to expect from the GMs and other players.
